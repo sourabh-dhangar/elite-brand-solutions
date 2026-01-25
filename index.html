@@ -1,32 +1,51 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Elite Brand Solutions | Build. Position. Grow.</title>
+
+    <link rel="icon" type="image/png" href="/logo.jpeg" />
+    <link rel="apple-touch-icon" href="/logo.jpeg" />
+    <meta name="theme-color" content="#030014" />
+
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@800;900&display=swap"
+      rel="stylesheet"
+    />
     <style>
       :root {
         /* The exact flyer gradient colors */
         --elite-blue: #2e3192;
         --elite-purple: #92278f;
         --elite-pink: #ed1e79;
-        --elite-gradient: linear-gradient(135deg, var(--elite-blue) 0%, var(--elite-purple) 50%, var(--elite-pink) 100%);
-        --elite-wave-gradient: linear-gradient(90deg, var(--elite-blue), var(--elite-purple), var(--elite-pink), var(--elite-purple), var(--elite-blue));
+        --elite-gradient: linear-gradient(
+          135deg,
+          var(--elite-blue) 0%,
+          var(--elite-purple) 50%,
+          var(--elite-pink) 100%
+        );
+        --elite-wave-gradient: linear-gradient(
+          90deg,
+          var(--elite-blue),
+          var(--elite-purple),
+          var(--elite-pink),
+          var(--elite-purple),
+          var(--elite-blue)
+        );
       }
 
       body {
-        font-family: 'Inter', sans-serif;
+        font-family: "Inter", sans-serif;
         scroll-behavior: smooth;
         background-color: #030014;
         color: white;
       }
       .font-heading {
-        font-family: 'Montserrat', sans-serif;
+        font-family: "Montserrat", sans-serif;
       }
 
       .bg-elite-gradient {
@@ -35,9 +54,15 @@
 
       /* Wave Text Animation */
       @keyframes gradient-wave {
-        0% { background-position: 0% 50%; }
-        50% { background-position: 100% 50%; }
-        100% { background-position: 0% 50%; }
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
       }
 
       .elite-wave-text {
@@ -51,31 +76,61 @@
 
       /* Advanced Animations */
       @keyframes fadeInUp {
-        from { opacity: 0; transform: translateY(30px); }
-        to { opacity: 1; transform: translateY(0); }
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
       }
 
       @keyframes scan {
-        0% { background-position: -200% 0; }
-        100% { background-position: 200% 0; }
+        0% {
+          background-position: -200% 0;
+        }
+        100% {
+          background-position: 200% 0;
+        }
       }
-      
+
       @keyframes shimmer {
-        0% { background-position: 200% 0; }
-        100% { background-position: -200% 0; }
+        0% {
+          background-position: 200% 0;
+        }
+        100% {
+          background-position: -200% 0;
+        }
       }
 
       @keyframes float-slow {
-        0%, 100% { transform: translateY(0); }
-        50% { transform: translateY(-15px); }
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-15px);
+        }
       }
 
-      .animate-reveal-up { animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
-      .animate-float-slow { animation: float-slow 6s ease-in-out infinite; }
-      .animate-shimmer { animation: shimmer 3s linear infinite; }
+      .animate-reveal-up {
+        animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+      }
+      .animate-float-slow {
+        animation: float-slow 6s ease-in-out infinite;
+      }
+      .animate-shimmer {
+        animation: shimmer 3s linear infinite;
+      }
 
       .text-scan {
-        background: linear-gradient(90deg, #fff 0%, var(--elite-pink) 50%, #fff 100%);
+        background: linear-gradient(
+          90deg,
+          #fff 0%,
+          var(--elite-pink) 50%,
+          #fff 100%
+        );
         background-size: 200% auto;
         color: transparent;
         -webkit-background-clip: text;
@@ -92,34 +147,40 @@
         border: 4px solid white;
         border-radius: 50%;
         overflow: hidden;
-        box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
       }
 
       .v-divider {
         width: 1px;
-        background: rgba(255,255,255,0.2);
+        background: rgba(255, 255, 255, 0.2);
         height: 80%;
       }
 
-      .delay-1 { animation-delay: 0.1s; }
-      .delay-2 { animation-delay: 0.2s; }
-      .delay-3 { animation-delay: 0.3s; }
+      .delay-1 {
+        animation-delay: 0.1s;
+      }
+      .delay-2 {
+        animation-delay: 0.2s;
+      }
+      .delay-3 {
+        animation-delay: 0.3s;
+      }
     </style>
     <script type="importmap">
-    {
-      "imports": {
-        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-        "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
-        "react/": "https://esm.sh/react@^19.2.3/",
-        "react": "https://esm.sh/react@^19.2.3",
-        "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
+      {
+        "imports": {
+          "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+          "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
+          "react/": "https://esm.sh/react@^19.2.3/",
+          "react": "https://esm.sh/react@^19.2.3",
+          "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
+        }
       }
-    }
     </script>
-  <link rel="stylesheet" href="/index.css">
-</head>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
   <body>
     <div id="root"></div>
-  <script type="module" src="/index.tsx"></script>
-</body>
+    <script type="module" src="/index.tsx"></script>
+  </body>
 </html>
