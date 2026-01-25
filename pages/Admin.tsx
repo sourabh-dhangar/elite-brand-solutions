@@ -33,7 +33,7 @@ const Admin: React.FC = () => {
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    if (password === 'admin123') {
+    if (password === 'elitebrandsolutions@gmail.com') {
       setIsAuthenticated(true);
       sessionStorage.setItem('elite_admin_session', 'active');
     } else {
@@ -109,7 +109,6 @@ const Admin: React.FC = () => {
               Unlock Dashboard
             </button>
           </form>
-          <p className="mt-4 text-xs text-gray-400">Hint: admin123</p>
         </div>
       </div>
     );
