@@ -19,6 +19,7 @@ const Navbar: React.FC = () => {
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services' },
+    { name: 'Portfolio', path: '/portfolio' },
     { name: 'About', path: '/about' },
     { name: 'Contact', path: '/contact' },
   ];
@@ -26,7 +27,7 @@ const Navbar: React.FC = () => {
   const isActive = (path: string) => location.pathname === path;
   
   // Pages that start with a dark background hero section:
-  const isTransparentStart = ['/', '/services', '/about', '/contact', '/privacy', '/terms'].includes(location.pathname);
+  const isTransparentStart = ['/', '/services', '/portfolio', '/about', '/contact', '/privacy', '/terms'].includes(location.pathname);
 
   // If page is transparent start, become solid only on scroll.
   // If page is NOT transparent start, always be solid.

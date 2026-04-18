@@ -10,6 +10,7 @@ import Contact from './pages/Contact';
 import Privacy from './pages/Privacy';
 import Terms from './pages/Terms';
 import Admin from './pages/Admin';
+import Portfolio from './pages/Portfolio';
 import WhatsAppButton from './components/WhatsAppButton';
 
 // Scroll to top on route change
@@ -35,6 +36,7 @@ const App: React.FC = () => {
             <Route path="/contact" element={<Contact />} />
             <Route path="/privacy" element={<Privacy />} />
             <Route path="/terms" element={<Terms />} />
+            <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/admin" element={<Admin />} />
           </Routes>
         </div>
